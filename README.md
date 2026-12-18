@@ -1,130 +1,183 @@
-<div align="center">
-
 # Ipadeola O. Taiwo
 
-### Cloud & DevOps Engineer
+<div align="center">
 
-**Azure · Terraform · GitHub Actions · Infrastructure as Code**
+### Cloud & DevOps Engineer | Azure Infrastructure | Terraform | CI/CD Automation
+
+Building, automating and troubleshooting cloud infrastructure. Combining a software engineering foundation with hands-on experience in Azure, Infrastructure as Code, containerisation and deployment automation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-taiwoipadeola.space-0066CC?style=flat-square)](https://www.taiwoipadeola.space)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ipadeola--taiwo-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ipadeola-taiwo/)
-[![Dev.to](https://img.shields.io/badge/Dev.to-highpee1991-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/highpee1991)
-[![Hashnode](https://img.shields.io/badge/Hashnode-highpeedev-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://highpeedev.hashnode.dev)
-[![Email](https://img.shields.io/badge/Email-ipadeola.it@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ipadeola.it@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=highpee1991&style=flat-square&color=0066CC)](https://github.com/highpee1991)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ipadeola-taiwo/)
+[![Dev.to](https://img.shields.io/badge/Dev.to-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/highpee1991)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Articles-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://highpeedev.hashnode.dev)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ipadeola.it@gmail.com)
 
-**Lagos, Nigeria · Remote-friendly · Open to opportunities**
+**Lagos, Nigeria · Open to Cloud, DevOps and Infrastructure Engineering opportunities**
 
 </div>
 
 ---
 
-## What I Do
+## About Me
 
-I build and automate production-grade cloud infrastructure — from secure Azure virtual networks and Terraform module systems to GitHub Actions CI/CD pipelines that deploy infrastructure automatically on every merge to main.
+I'm a Cloud & DevOps Engineer with a software engineering foundation and a practical interest in building, automating and operating cloud infrastructure.
 
-Every project below was built in a live cloud environment, hit real production errors, and has a published article documenting exactly what happened and why.
+My work focuses on Microsoft Azure, Terraform, CI/CD automation, containerisation, cloud networking, infrastructure security and monitoring.
+
+I enjoy understanding how systems work beyond the initial deployment. That means investigating infrastructure failures, tracing configuration issues, managing Terraform state, improving deployment workflows and documenting the lessons learned.
+
+I approach engineering through hands-on implementation: designing infrastructure, writing code, deploying applications, testing configurations and troubleshooting real issues.
+
+I'm particularly interested in opportunities where I can contribute to cloud infrastructure, deployment automation, platform reliability and continuous improvement.
 
 ---
 
 ## Featured Projects
 
-| Project | Stack | What It Does |
+These projects demonstrate my hands-on work across Azure infrastructure, Terraform, application deployment and automation.
+
+| Project | Technologies | Overview |
 |---|---|---|
-| [**terraform-cicd-pipeline**](https://github.com/highpee1991/terraform-cicd-pipeline) | GitHub Actions · Terraform · Azure · Service Principal · cloud-init | Three-stage automated pipeline: validate → plan → apply. Triggered on push and PR. Deploys to Azure only on merge to main. Zero manual terraform commands in production. Nine real pipeline failures traced and fixed. |
-| [**terraform-enterprise**](https://github.com/highpee1991/terraform-enterprise) | Terraform · Azure · Modules · Remote State · State Locking | Three isolated Azure environments (payments, analytics, platform) deployed from one reusable Terraform module. Remote state in Azure Blob Storage. Survived live network failure — state recovery documented. |
-| [**terraform-IAC**](https://github.com/highpee1991/terraform-IAC) | Terraform · Azure VM · Azure Storage · Remote Backend | Full Azure VM stack with remote state and locking. State locking proven live with two-terminal concurrent-apply test. NSG association issue documented — the piece most tutorials skip. |
-| [**Terraform-Virtual-Machine-Deployment**](https://github.com/highpee1991/Terraform-Virtual-Machine-Deployment) | Terraform · HCL · Azure VM · Ubuntu 22.04 · Nginx | End-to-end IaC from providers to a running web server. Five production errors diagnosed from first principles including silent NSG association failure. |
-| [**azure-cli-lab**](https://github.com/highpee1991/azure-cli-lab) | Azure CLI · Bash · Ubuntu · Nginx · NSG · SCP | Live website deployed to Azure VM via CLI only — no portal. NSG priority conflict diagnosed and fixed. Bash provisioner for repeatable one-command redeploy. |
+| [**PayNaija Support Desk**](https://github.com/highpee1991/paynaija-support) | Azure · Terraform · GitHub Actions · Docker · React · Node.js · PostgreSQL · Application Gateway | Designed and deployed a three-tier support ticket application on Azure. Implemented private networking, Azure Container Instances, Azure Container Registry, PostgreSQL, HTTPS through Application Gateway, Key Vault integration, Terraform remote state, GitHub Actions CI/CD with OIDC authentication, and Azure Monitor diagnostics and alerts. |
+| [**Terraform CI/CD Pipeline**](https://github.com/highpee1991/terraform-cicd-pipeline) | Terraform · Azure · GitHub Actions · HCL | Automated Terraform infrastructure delivery with GitHub Actions. Covers configuration validation, Terraform planning, controlled deployment, workflow troubleshooting and deployment safeguards. |
+| [**Terraform Enterprise Infrastructure**](https://github.com/highpee1991/terraform-enterprise) | Terraform · Azure · Modules · Remote State · State Locking | Built reusable Terraform modules for multiple isolated Azure environments. Explores remote state management, state locking, infrastructure reuse and recovery considerations. |
+| [**Terraform Azure Infrastructure**](https://github.com/highpee1991/terraform-IAC) | Terraform · Azure · Virtual Machines · Storage · Remote Backend | Provisioned Azure infrastructure using Terraform and configured remote state storage and locking. Includes practical infrastructure troubleshooting and state-management exercises. |
+| [**Terraform Virtual Machine Deployment**](https://github.com/highpee1991/Terraform-Virtual-Machine-Deployment) | Terraform · Azure VM · Ubuntu · Nginx | Automated the provisioning of an Azure Linux virtual machine and deployment of an Nginx web server using Infrastructure as Code. |
+| [**Azure CLI Lab**](https://github.com/highpee1991/azure-cli-lab) | Azure CLI · Bash · Linux · Nginx · NSG · SCP | Deployed and managed an Azure-hosted website using command-line tools. Covers VM provisioning, networking configuration, file transfer and repeatable deployment automation. |
+
+**Live application:** [support.taiwoipadeola.space](https://support.taiwoipadeola.space)
+
+**Project walkthrough:** [DEV.to](https://dev.to/highpee1991/building-paynaija-support-desk-on-azure-a-three-tier-deployment-with-terraform-and-github-actions-1eeg) · [Hashnode](https://highpeedev.hashnode.dev/building-paynaija-support-desk-on-azure-a-three-tier-deployment-with-terraform-and-github-actions)
 
 ---
 
-## Technical Stack
+## Technical Skills
 
-**Cloud Platform**
+### Cloud Platforms
+- Microsoft Azure
+- Azure Resource Manager and Azure CLI
+- AWS cloud fundamentals
+- Cloud resource provisioning and administration
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Azure CLI](https://img.shields.io/badge/Azure_CLI-0089D0?style=flat-square&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+### Infrastructure as Code
+- Terraform and HCL
+- Reusable Terraform modules
+- Remote state and state locking
+- Environment-specific configuration
+- Infrastructure planning, validation and deployment
 
-**Infrastructure as Code**
+### CI/CD and Automation
+- GitHub Actions
+- Automated build and deployment workflows
+- Terraform CI/CD
+- Git and GitHub
+- Bash scripting
+- Azure authentication with OpenID Connect
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![HCL](https://img.shields.io/badge/HCL-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+### Containers and Application Deployment
+- Docker
+- Azure Container Instances
+- Azure Container Registry
+- Kubernetes fundamentals
+- Nginx
+- React, Node.js and Express
 
-**CI/CD & Automation**
+### Azure Networking and Security
+- Virtual Networks and Subnets
+- Network Security Groups
+- NAT Gateway
+- Application Gateway
+- Private networking and DNS
+- Azure RBAC and Microsoft Entra ID
+- Managed identities
+- Azure Key Vault
+- HTTPS and TLS configuration
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+### Monitoring and Operations
+- Azure Monitor
+- Log Analytics
+- Diagnostic settings
+- Infrastructure alerts
+- Application health checks
+- Linux administration
+- Infrastructure troubleshooting
 
-**Containers & Cloud Native**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-**OS & Tooling**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+### Programming and Development
+- Python
+- Bash
+- Java
+- JavaScript
+- SQL
+- Git
 
 ---
 
-## Azure Infrastructure Skills
+## Selected Azure Infrastructure Experience
 
-```
-Compute:      Virtual Machines · VM Scale Sets · Availability Sets
-Networking:   VNet · Subnet · NSG · Azure Bastion · NAT Gateway
-              VNet Peering · Public IP · NIC · Load Balancer
-Storage:      Storage Accounts · Blob Storage · Static Web Hosting
-Identity:     Microsoft Entra ID · Azure RBAC · Service Principals
-              SSH Authentication · Managed Identity
-IaC:          Terraform Modules · Remote State · State Locking
-              locals · tfvars · multi-environment deployments
-CI/CD:        GitHub Actions · Validate → Plan → Apply pipelines
-              Artifact management · Controlled deployment
-              cloud-init provisioning · GitHub Secrets
-```
+| Area | Hands-on Technologies |
+|---|---|
+| Compute | Azure Virtual Machines, Azure Container Instances |
+| Networking | VNet, Subnets, NSGs, NAT Gateway, Application Gateway, Private DNS |
+| Storage | Azure Storage Accounts, Blob Storage, Terraform remote backend |
+| Identity and Security | Microsoft Entra ID, Azure RBAC, Managed Identity, Key Vault, OIDC |
+| Containers | Docker, Azure Container Registry, Azure Container Instances |
+| Infrastructure as Code | Terraform, reusable modules, remote state, state locking |
+| CI/CD | GitHub Actions, automated validation, planning and deployment |
+| Monitoring | Azure Monitor, Log Analytics, diagnostic settings and alerts |
 
 ---
 
-## Writing
+## Technical Writing
 
-I document every build — including the errors and how I fixed them. 10+ published technical articles across Dev.to and Hashnode.
+I document my engineering work, including architecture decisions, implementation steps, troubleshooting and lessons learned.
 
-Recent articles:
+Some of my articles:
+
 - [Building a Terraform CI/CD Pipeline With GitHub Actions](https://dev.to/highpee1991/building-a-terraform-cicd-pipeline-with-github-actions-and-debugging-every-single-thing-that-15bf)
-- [Refactoring Terraform Into Reusable Modules](https://dev.to/highpee1991/refactoring-terraform-infrastructure-into-reusable-modules-multi-environment-one-codebase-39a)
-- [Building Enterprise Azure Infrastructure With Remote State](https://dev.to/highpee1991/building-enterprise-azure-infrastructure-with-terraform-and-remote-state-5bm2)
+- [Refactoring Terraform Infrastructure Into Reusable Modules](https://dev.to/highpee1991/refactoring-terraform-infrastructure-into-reusable-modules-multi-environment-one-codebase-39a)
+- [Building Enterprise Azure Infrastructure With Terraform and Remote State](https://dev.to/highpee1991/building-enterprise-azure-infrastructure-with-terraform-and-remote-state-5bm2)
 - [Deploying a Live Website on Azure Using Only the CLI](https://dev.to/highpee1991/i-deployed-a-live-website-on-azure-using-only-the-cli-no-portal-no-clicking-4men)
+- [Building PayNaija Support Desk on Azure](https://dev.to/highpee1991/building-paynaija-support-desk-on-azure-a-three-tier-deployment-with-terraform-and-github-actions-1eeg)
 
-→ All articles: [dev.to/highpee1991](https://dev.to/highpee1991) · [highpeedev.hashnode.dev](https://highpeedev.hashnode.dev)
+**More writing:** [DEV.to](https://dev.to/highpee1991) · [Hashnode](https://highpeedev.hashnode.dev)
 
 ---
 
-## Certifications
+## Certifications and Professional Development
 
-- 🏅 **Cloud & DevOps Engineering Certificate** — Hagital Consulting, September 2026 *(6-month intensive project-based programme)*
-- ✅ **LFS101** — Introduction to Linux, The Linux Foundation *(ID: LF-ocxio1nmwz)*
-- ✅ **LFS158** — Introduction to Kubernetes, The Linux Foundation
-- ✅ **LFS250** — Kubernetes & Cloud Native Essentials, The Linux Foundation
-- ✅ **Google Cybersecurity Professional Certificate** — Google/Coursera
-- ✅ **Microsoft AI Skills Fest 2026** — Microsoft
+- **Cloud & DevOps Engineering Certificate** — Hagital Consulting, September 2026
+- **LFS101** — Introduction to Linux, The Linux Foundation
+- **LFS158** — Introduction to Kubernetes, The Linux Foundation
+- **LFS250** — Kubernetes and Cloud Native Essentials, The Linux Foundation
+- **Google Cybersecurity Professional Certificate** — Google/Coursera
+- **Microsoft AI Skills Fest 2026** — Microsoft
 
 ---
 
 ## Currently
 
-- 🔧 Building a 3-tier containerised application — Docker, Terraform, GitHub Actions, HTTPS, custom domain
-- 🌍 Open to **Junior Cloud Engineer**, **Junior DevOps Engineer**, **Azure Infrastructure Engineer**, and **Cloud Support Engineer** roles — remote or Lagos-based
-- 📬 Reach me: [ipadeola.it@gmail.com](mailto:ipadeola.it@gmail.com) · [taiwoipadeola.space](https://www.taiwoipadeola.space)
+- Developing and improving cloud infrastructure projects using Terraform and Azure.
+- Building automated infrastructure deployment workflows with GitHub Actions.
+- Exploring cloud security, infrastructure reliability, monitoring and operational best practices.
+- Documenting practical engineering work through GitHub, DEV.to and Hashnode.
+- Open to Cloud Engineer, DevOps Engineer, Azure Cloud Engineer, Cloud Infrastructure Engineer and suitable Platform Engineering opportunities.
 
 ---
+
+## Let's Connect
+
+I'm interested in connecting with engineering teams, recruiters and professionals working in Cloud Engineering, DevOps, Infrastructure Automation and Platform Engineering.
+
+**Email:** [ipadeola.it@gmail.com](mailto:ipadeola.it@gmail.com)
+
+**Portfolio:** [www.taiwoipadeola.space](https://www.taiwoipadeola.space)
+
+**LinkedIn:** [linkedin.com/in/ipadeola-taiwo](https://www.linkedin.com/in/ipadeola-taiwo/)
 
 <div align="center">
 
 *"Infrastructure should fail loudly with a clear error rather than succeed silently with wrong values."*
 
-**[View Portfolio](https://www.taiwoipadeola.space) · [Read Articles](https://dev.to/highpee1991) · [Connect on LinkedIn](https://www.linkedin.com/in/ipadeola-taiwo/)**
+**[Portfolio](https://www.taiwoipadeola.space) · [GitHub Projects](https://github.com/highpee1991?tab=repositories) · [Technical Articles](https://dev.to/highpee1991)**
 
 </div>
